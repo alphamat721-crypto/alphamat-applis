@@ -42,5 +42,6 @@ Aussi : applis web gratuites ([BINGO](https://bingoz.pages.dev/), [MatStoriesLab
 
 ## Pour l'administrateur
 - Chaque nouvelle Release d'un dépôt privé est recopiée ici automatiquement toutes les heures (`.github/workflows/miroir.yml`, secret `APK_TOKEN` requis dans ce dépôt).
-- Dépôt manuel : mettre les APK (noms d'origine, ex. `Sonorix_v2.3.0.apk`) dans `arrivee/` ; ils sont publiés puis retirés.
+- **Robot manuel** : Add file › Upload files ici même, avec les APK sous leur nom d'origine (ex. `Mutuelle_v1.0.0.apk` + `Mutuelle_Lite_v1.0.0.apk`) ; ils sont publiés en 1 à 2 minutes puis retirés. Aucun jeton nécessaire.
+- Copie immédiate depuis les dépôts privés : Actions › « Copier les nouvelles versions… » › Run workflow (nécessite `APK_TOKEN` avec accès à chaque dépôt privé).
 - Liste des applis et noms des fichiers : `outils/applis.txt`.

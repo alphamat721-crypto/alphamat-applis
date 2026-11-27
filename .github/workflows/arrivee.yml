@@ -1,11 +1,12 @@
-name: Publier les APK déposés dans arrivee/
+name: Robot manuel - publier les APK déposés
 
-# Déposer des APK (noms d'origine, ex. Sonorix_v2.3.0.apk, Sonorix_Lite_v2.3.0.apk) dans le dossier arrivee/ :
-# ils sont publiés en Releases selon outils/applis.txt, puis retirés du dossier.
+# ROBOT MANUEL. Déposer des APK (noms d'origine, ex. Mutuelle_v1.0.0.apk, Mutuelle_Lite_v1.0.0.apk)
+# à la RACINE du dépôt (Add file › Upload files) ou dans arrivee/ :
+# ils sont publiés en Releases selon outils/applis.txt, puis retirés. Aucun jeton nécessaire.
 on:
   push:
     branches: [main]
-    paths: ['arrivee/**']
+    paths: ['arrivee/**', '*.apk']
   workflow_dispatch:
 
 permissions:
@@ -28,20 +29,21 @@ jobs:
           fait=0
           while IFS='|' read -r depot dc dl nom pre; do
             case "$depot" in ''|\#*) continue ;; esac
-            for c in arrivee/${dc}*.apk; do
+            for c in arrivee/${dc}*.apk ./${dc}*.apk; do
+              dir=$(dirname "$c")
               v=$(basename "$c" | sed -E "s/^${dc}([0-9][0-9.]*[0-9])\.apk$/\1/")
               [ "$v" = "$(basename "$c")" ] && { echo "Nom non reconnu : $c"; continue; }
               l=""
-              [ -n "$dl" ] && [ -e "arrivee/${dl}${v}.apk" ] && l="arrivee/${dl}${v}.apk"
+              [ -n "$dl" ] && [ -e "$dir/${dl}${v}.apk" ] && l="$dir/${dl}${v}.apk"
               bash outils/publier.sh "$pre" "$nom" "$v" "$c" "$l"
               fait=1
             done
           done < outils/applis.txt
-          ls arrivee
-      - name: Vider le dossier arrivee
+          [ "$fait" = 1 ] || echo "Aucun APK reconnu (vérifiez les noms, ex. Mutuelle_v1.0.0.apk)."
+      - name: Retirer les APK déposés
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -q --ignore-unmatch arrivee/*.apk
+          git rm -q --ignore-unmatch 'arrivee/*.apk' '*.apk' || true
           git commit -q -m "arrivee : APK publiés, dossier vidé" || exit 0
           git push
