@@ -1,0 +1,19 @@
+# depot | debut du nom de l'APK complet | debut du nom de l'APK Lite (vide si un seul APK) | Nom des fichiers | prefixe
+hv-plus|HV_Plus_v|HV_Plus_Lite_v|HV_Plus|hvplus
+images-texte|ImageTexte_v|ImageTexte_Lite_v|ImageTexte|imagetexte
+capture-gest|CaptureGest_v|CaptureGest_Lite_v|CaptureGest|capturegest
+sonorix|Sonorix_v|Sonorix_Lite_v|Sonorix|sonorix
+avconverter|FilesConverter_v|FilesConverter_Lite_v|FilesConverter|filesconverter
+appelo|Appelo_v|Appelo_Lite_v|Appelo|appelo
+clavier-chic|clavierchic_v|clavierchiclite_v|ClavierChic|clavierchic
+statubox|StatuBox_v||StatuBox|statubox
+enregistreur-appel|EnregistreurAppels_v||EnregistreurAppels|enregistreurappels
+blocbulles|BlocBulles_v||BlocBulles|blocbulles
+jeuxdenfants|calculmalin_v||CalculMalin|calculmalin
+jeuxdenfants|motsmalins_v||MotsMalins|motsmalins
+jeuxdenfants|petitgenie_v||PetitGenie|petitgenie
+applis-apk|BINGO_v||BINGO|bingo
+applis-apk|MatStoriesLab_v||MatStoriesLab|matstorieslab
+applis-apk|FasoTiim_v||FasoTiim|fasotiim
+applis-apk|SuguRaaga_v||SuguRaaga|suguraaga
+applis-apk|Retour_v||Retour|retour

@@ -1,0 +1,47 @@
+name: Copier les nouvelles versions des dépôts privés
+
+# Toutes les heures, regarde la dernière Release de chaque dépôt privé (outils/applis.txt)
+# et la publie ici si elle n'y est pas encore.
+# Il faut le secret APK_TOKEN dans CE dépôt (jeton avec accès en lecture aux dépôts privés).
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publication
+
+jobs:
+  miroir:
+    runs-on: ubuntu-latest
+    env:
+      LECTURE: ${{ secrets.APK_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copier
+        if: env.LECTURE != ''
+        run: |
+          set -uo pipefail
+          proprio="${GITHUB_REPOSITORY%%/*}"
+          while IFS='|' read -r depot dc dl nom pre; do
+            case "$depot" in ''|\#*) continue ;; esac
+            tag=$(GH_TOKEN="$LECTURE" gh api "repos/$proprio/$depot/releases/latest" --jq .tag_name 2>/dev/null) || { echo "$depot : pas de Release lisible"; continue; }
+            v="${tag#v}"
+            if gh release view "$pre-v$v" >/dev/null 2>&1; then echo "$nom $v : déjà publié"; continue; fi
+            d=$(mktemp -d)
+            GH_TOKEN="$LECTURE" gh release download "$tag" -R "$proprio/$depot" -D "$d" -p "${dc}*.apk" || true
+            [ -n "$dl" ] && { GH_TOKEN="$LECTURE" gh release download "$tag" -R "$proprio/$depot" -D "$d" -p "${dl}*.apk" || true; }
+            c=$(ls "$d"/${dc}*.apk 2>/dev/null | head -1)
+            [ -z "$c" ] && { echo "$nom : APK introuvable dans $tag"; rm -rf "$d"; continue; }
+            l=""; [ -n "$dl" ] && l=$(ls "$d"/${dl}*.apk 2>/dev/null | head -1)
+            bash outils/publier.sh "$pre" "$nom" "$v" "$c" "$l" || echo "$nom : échec de publication"
+            rm -rf "$d"
+          done < outils/applis.txt
+      - name: Rappel
+        if: env.LECTURE == ''
+        run: |
+          echo "Secret APK_TOKEN absent dans alphamat-applis : rien n'est copié."

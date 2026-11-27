@@ -6,13 +6,30 @@ Les liens ci-dessous donnent **toujours la dernière version**.
 | Appli | Pour quoi faire | Android 8 et plus | Android 5.1 à 7 |
 |---|---|---|---|
 | 🎬 **HV+** | Lecteur de vidéos et d'images : gestes, sous-titres, égaliseur 3D, écoute en arrière-plan, coffre privé | [HV_Plus.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/hvplus/HV_Plus.apk) | [HV_Plus_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/hvplus/HV_Plus_Lite.apk) |
+| 🔤 **Image Texte** | Lire le texte des images (sans Internet) et retoucher les images | [ImageTexte.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/imagetexte/ImageTexte.apk) | [ImageTexte_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/imagetexte/ImageTexte_Lite.apk) |
+| 📸 **CaptureGest** | Capture d'écran par bulle, notification ou geste ; rogner, partager | [CaptureGest.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/capturegest/CaptureGest.apk) | [CaptureGest_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/capturegest/CaptureGest_Lite.apk) |
+| 🎵 **Sonorix** | Lecteur de musique 3D, égaliseur, bass booster, visualiseurs | [Sonorix.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/sonorix/Sonorix.apk) | [Sonorix_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/sonorix/Sonorix_Lite.apk) |
+| 🔄 **Files Converter** | Convertir audio, vidéo, images et documents | [FilesConverter.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/filesconverter/FilesConverter.apk) | [FilesConverter_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/filesconverter/FilesConverter_Lite.apk) |
+| 📞 **Appelo+** | Appels, SMS, sauvegarde et enregistrement des appels | [Appelo.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/appelo/Appelo.apk) | [Appelo_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/appelo/Appelo_Lite.apk) |
+| ⌨️ **Clavier Chic** | Clavier AZERTY/QWERTY en relief, suggestions, emojis | [ClavierChic.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/clavierchic/ClavierChic.apk) | [ClavierChic_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/clavierchic/ClavierChic_Lite.apk) |
+| 💾 **StatuBox** | Sauvegarder les statuts WhatsApp et les stickers | [StatuBox.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/statubox/StatuBox.apk) | — |
+| 🎙️ **Enregistreur d'appels** | Enregistrer les appels | [EnregistreurAppels.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/enregistreurappels/EnregistreurAppels.apk) | même fichier |
+| 🫧 **Bloc Bulles** | Jeu de bulles et de blocs, 100 niveaux | [BlocBulles.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/blocbulles/BlocBulles.apk) | même fichier |
+| ➕ **Calcul Malin** | Jeux de calcul pour enfants | [CalculMalin.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/calculmalin/CalculMalin.apk) | même fichier |
+| 📖 **Mots Malins** | Jeux de lecture et de mots pour enfants | [MotsMalins.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/motsmalins/MotsMalins.apk) | même fichier |
+| 🧠 **Petit Génie** | Mémoire, logique et éveil pour enfants | [PetitGenie.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/petitgenie/PetitGenie.apk) | même fichier |
+| 🧩 **BINGO** | Énigmes (version Android du site) | [BINGO.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/bingo/BINGO.apk) | même fichier |
+| 😂 **MatStoriesLab** | Histoires drôles à partager | [MatStoriesLab.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/matstorieslab/MatStoriesLab.apk) | même fichier |
+| 🗣️ **Faso Tiim** | Version Android de fasotiim.pages.dev | [FasoTiim.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/fasotiim/FasoTiim.apk) | même fichier |
+| 🛒 **SuguRaaga** | Marché virtuel (version Android du site) | [SuguRaaga.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/suguraaga/SuguRaaga.apk) | même fichier |
+| 🔍 **Retour** | Recherche inversée d'images, vidéos et texte | [Retour.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/retour/Retour.apk) | même fichier |
 
 ## Installer
 1. Touchez le lien de votre version d'Android : le fichier `.apk` se télécharge.
 2. Ouvrez-le. Si le téléphone le demande, autorisez l'installation depuis votre navigateur.
 3. Pour une mise à jour, installez simplement par-dessus : vos réglages sont gardés.
 
-Les applis vérifient elles-mêmes s'il existe une nouvelle version et vous la proposent.
+HV+ vérifie elle-même s'il existe une nouvelle version et vous la propose. Pour les autres applis, revenez sur cette page : les liens donnent toujours la dernière version.
 
 Toutes les versions : onglet [Releases](https://github.com/alphamat721-crypto/alphamat-applis/releases).
 
@@ -21,3 +38,8 @@ Toutes les versions : onglet [Releases](https://github.com/alphamat721-crypto/al
 - E-mail : alphamat721@gmail.com
 
 Aussi : applis web gratuites ([BINGO](https://bingoz.pages.dev/), [MatStoriesLab](https://matstorieslab.pages.dev/), [Faso Tiim](https://fasotiim.pages.dev/), [SuguRaaga](https://suguraga.pages.dev/), [Retour](https://retour.pages.dev/)) et logiciels Windows Baara et Lognafa (sur demande).
+
+## Pour l'administrateur
+- Chaque nouvelle Release d'un dépôt privé est recopiée ici automatiquement toutes les heures (`.github/workflows/miroir.yml`, secret `APK_TOKEN` requis dans ce dépôt).
+- Dépôt manuel : mettre les APK (noms d'origine, ex. `Sonorix_v2.3.0.apk`) dans `arrivee/` ; ils sont publiés puis retirés.
+- Liste des applis et noms des fichiers : `outils/applis.txt`.
