@@ -17,3 +17,4 @@ applis-apk|MatStoriesLab_v||MatStoriesLab|matstorieslab
 applis-apk|FasoTiim_v||FasoTiim|fasotiim
 applis-apk|SuguRaaga_v||SuguRaaga|suguraaga
 applis-apk|Retour_v||Retour|retour
+mutuelle|Mutuelle_v|Mutuelle_Lite_v|Mutuelle|mutuelle
