@@ -46,6 +46,8 @@ h1 span{color:#ffc27a}
 .btn:active{-webkit-transform:translateY(4px);transform:translateY(4px);box-shadow:0 2px 0 #b9573a,0 4px 10px rgba(0,0,0,.35)}
 .btn.lite{background:#7fc8ff;background:linear-gradient(145deg,#9fe7ff,#5fa8ff);box-shadow:0 6px 0 #2f5fa8,0 10px 18px rgba(0,0,0,.35)}
 .btn.lite:active{box-shadow:0 2px 0 #2f5fa8,0 4px 10px rgba(0,0,0,.35)}
+.btn.wa{background:#25d366;color:#06301a;box-shadow:0 6px 0 #138a40,0 10px 18px rgba(0,0,0,.35)}
+.btn.wa:active{box-shadow:0 2px 0 #138a40,0 4px 10px rgba(0,0,0,.35)}
 .btn small{display:block;font-weight:500;font-size:12px;opacity:.85}
 .btn.conseil{outline:3px solid #8ff0bf;outline-offset:2px}
 .vide{display:none;text-align:center;padding:30px;color:#aab2df}
@@ -69,6 +71,14 @@ h1 span{color:#ffc27a}
 .pied{margin-top:30px;text-align:center;color:#9aa3d6;font-size:13.5px}
 .pied a{color:#ffd27a}
 .web a{display:inline-block;margin:4px;padding:7px 12px;border-radius:18px;background:rgba(255,255,255,.08);text-decoration:none;font-size:13.5px}
+.voile{display:none;position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(5,8,20,.78);z-index:20;padding:20px;overflow-y:auto}
+.voile.ouvert{display:block}
+.fenetre{max-width:420px;margin:8vh auto 0;padding:22px 20px 16px;border-radius:22px;text-align:center;background:#1a2150;background:linear-gradient(160deg,#232b66,#151a3d);border:1px solid rgba(255,255,255,.15);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.fen-ico{font-size:44px}
+.fenetre h4{font-size:20px;margin:6px 0 10px}
+.fenetre p{color:#d5daf7;font-size:15px;margin-top:6px}
+.etape{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.08);font-size:15px;text-align:left}
+.fen-non{margin-top:12px;background:none;border:0;color:#aab2df;font-size:15px;padding:8px 16px;cursor:pointer;font-family:inherit}
 .toast{position:fixed;left:50%;bottom:24px;-webkit-transform:translateX(-50%);transform:translateX(-50%);background:#fff;color:#1b1030;padding:10px 18px;border-radius:20px;font-weight:600;font-size:14px;display:none;z-index:9;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 </style>
 </head>
@@ -115,8 +125,8 @@ h1 span{color:#ffc27a}
         <li>Touchez <b>Installer</b>, puis <b>Ouvrir</b>.</li>
       </ol>
     </div></div>
-    <div class="pli"><button class="q" type="button">Le téléphone affiche un avertissement, est-ce normal ?</button><div class="r">
-      Oui. Android avertit pour toute appli qui ne vient pas du Play Store. Si Play Protect pose la question, choisissez « Installer quand même ».
+    <div class="pli"><button class="q" type="button">Chrome dit « Fichier potentiellement dangereux », est-ce normal ?</button><div class="r">
+      Oui, c'est normal. Chrome affiche ce message pour <b>toutes</b> les applis téléchargées hors du Play Store, quelles qu'elles soient : il ne vérifie pas le contenu du fichier, il signale seulement qu'il s'agit d'une application. Touchez <b>« Télécharger quand même »</b>. Ensuite, si Play Protect pose la question, choisissez <b>« Installer quand même »</b>.
     </div></div>
     <div class="pli"><button class="q" type="button">Comment faire une mise à jour ?</button><div class="r">
       Revenez sur cette page et téléchargez de nouveau l'appli : les boutons donnent <b>toujours la dernière version</b>. Installez-la par-dessus l'ancienne, vos réglages sont gardés. Les applis vous proposent aussi elles-mêmes la nouvelle version.
@@ -152,6 +162,18 @@ h1 span{color:#ffc27a}
   </footer>
 </div>
 <div class="toast" id="toast"></div>
+<div class="voile" id="voile">
+  <div class="fenetre">
+    <div class="fen-ico">🛡️</div>
+    <h4>Avant de télécharger</h4>
+    <p>Chrome va peut-être afficher <b>« Fichier potentiellement dangereux »</b>.</p>
+    <p>Pas d'inquiétude : il affiche ce message pour <b>toutes</b> les applis qui ne viennent pas du Play Store.</p>
+    <div class="etape">👉 Touchez <b>« Télécharger quand même »</b></div>
+    <div class="etape">👉 Puis ouvrez le fichier et touchez <b>« Installer »</b></div>
+    <a class="btn" id="fenOk" href="#">✅ Compris, télécharger</a>
+    <button class="fen-non" id="fenNon" type="button">Annuler</button>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -168,7 +190,7 @@ h1 span{color:#ffc27a}
     ["Appelo+", "📞", "#00b09b,#96c93d", "Communication", "Gérer vos appels et SMS, avec sauvegarde et enregistrement des appels.", "appelo", "Appelo", true],
     ["StatuBox", "💾", "#25d366,#128c7e", "Communication", "Sauvegarder les statuts WhatsApp et les stickers que vous aimez.", "statubox", "StatuBox", false],
     ["Enregistreur d'appels", "🎙️", "#536976,#292e49", "Communication", "Enregistrer vos appels simplement.", "enregistreurappels", "EnregistreurAppels", false],
-    ["Mutuelle", "🤝", "#3a7bd5,#00d2ff", "Outils", "Caisse de solidarité : cotisations vérifiées par numéro d'adhérent.", "mutuelle", "Mutuelle", true],
+    ["Mutuelle", "🤝", "#3a7bd5,#00d2ff", "Outils", "Caisse de solidarité : cotisations vérifiées par numéro d'adhérent. Disponible sur demande.", "mutuelle", "Mutuelle", "whatsapp"],
     ["Bloc Bulles", "🫧", "#ee9ca7,#ff6a88", "Jeux", "Jeu de bulles et de blocs, 100 niveaux.", "blocbulles", "BlocBulles", false],
     ["Calcul Malin", "➕", "#f12711,#f5af19", "Enfants", "Jeux de calcul pour apprendre en s'amusant.", "calculmalin", "CalculMalin", false],
     ["Mots Malins", "📖", "#56ab2f,#a8e063", "Enfants", "Jeux de lecture et de mots pour enfants.", "motsmalins", "MotsMalins", false],
@@ -215,7 +237,10 @@ h1 span{color:#ffc27a}
       var c = a[2].split(",");
       var lien = BASE + a[5] + "/" + a[6];
       var boutons;
-      if (a[7]) {
+      if (a[7] === "whatsapp") {
+        boutons = '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/22677769765?text=' +
+          encodeURIComponent("Bonjour, je voudrais l'application " + a[0] + ".") + '">💬 Demander sur WhatsApp<small>Envoyée sur demande</small></a>';
+      } else if (a[7]) {
         boutons =
           '<a class="btn' + (versionAndroid !== null && !ancien ? " conseil" : "") + '" href="' + lien + '.apk">⬇️ Télécharger<small>Android 8 et plus</small></a>' +
           '<a class="btn lite' + (ancien ? " conseil" : "") + '" href="' + lien + '_Lite.apk">⬇️ Version Lite<small>Android 5.1 à 7</small></a>';
@@ -294,6 +319,22 @@ h1 span{color:#ffc27a}
       } else { copieAncienne(); }
     } catch (e) { copieAncienne(); }
   };
+
+  // Explication de l'avertissement de Chrome avant le premier téléchargement de la visite
+  var voile = document.getElementById("voile"), fenOk = document.getElementById("fenOk");
+  var expliquee = false;
+  grille.onclick = function (e) {
+    e = e || window.event;
+    var t = e.target || e.srcElement;
+    while (t && t !== grille && !(t.tagName === "A" && t.className.indexOf("btn") >= 0)) t = t.parentNode;
+    if (!t || t === grille || t.className.indexOf("wa") >= 0 || expliquee) return;
+    if (e.preventDefault) e.preventDefault(); else e.returnValue = false;
+    fenOk.href = t.href;
+    voile.className = "voile ouvert";
+  };
+  fenOk.onclick = function () { expliquee = true; voile.className = "voile"; };
+  document.getElementById("fenNon").onclick = function () { voile.className = "voile"; };
+  voile.onclick = function (e) { e = e || window.event; if ((e.target || e.srcElement) === voile) voile.className = "voile"; };
 
   dessiner();
 })();

@@ -14,7 +14,7 @@ Les liens ci-dessous donnent **toujours la dernière version**.
 | 🔄 **Files Converter** | Convertir audio, vidéo, images et documents | [FilesConverter.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/filesconverter/FilesConverter.apk) | [FilesConverter_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/filesconverter/FilesConverter_Lite.apk) |
 | 📞 **Appelo+** | Appels, SMS, sauvegarde et enregistrement des appels | [Appelo.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/appelo/Appelo.apk) | [Appelo_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/appelo/Appelo_Lite.apk) |
 | ⌨️ **Clavier Chic** | Clavier AZERTY/QWERTY en relief, suggestions, emojis | [ClavierChic.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/clavierchic/ClavierChic.apk) | [ClavierChic_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/clavierchic/ClavierChic_Lite.apk) |
-| 🤝 **Mutuelle** | Caisse de solidarité : cotisations vérifiées par numéro d'adhérent | [Mutuelle.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/mutuelle/Mutuelle.apk) | [Mutuelle_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/mutuelle/Mutuelle_Lite.apk) |
+| 🤝 **Mutuelle** | Caisse de solidarité : cotisations vérifiées par numéro d'adhérent | [Sur demande (WhatsApp)](https://wa.me/22677769765) | sur demande |
 | 💾 **StatuBox** | Sauvegarder les statuts WhatsApp et les stickers | [StatuBox.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/statubox/StatuBox.apk) | — |
 | 🎙️ **Enregistreur d'appels** | Enregistrer les appels | [EnregistreurAppels.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/enregistreurappels/EnregistreurAppels.apk) | même fichier |
 | 🫧 **Bloc Bulles** | Jeu de bulles et de blocs, 100 niveaux | [BlocBulles.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/blocbulles/BlocBulles.apk) | même fichier |
@@ -29,8 +29,9 @@ Les liens ci-dessous donnent **toujours la dernière version**.
 
 ## Installer
 1. Touchez le lien de votre version d'Android : le fichier `.apk` se télécharge.
-2. Ouvrez-le. Si le téléphone le demande, autorisez l'installation depuis votre navigateur.
-3. Pour une mise à jour, installez simplement par-dessus : vos réglages sont gardés.
+2. Si Chrome affiche « Fichier potentiellement dangereux » (il le fait pour toute appli hors Play Store), touchez « Télécharger quand même ».
+3. Ouvrez-le. Si le téléphone le demande, autorisez l'installation depuis votre navigateur.
+4. Pour une mise à jour, installez simplement par-dessus : vos réglages sont gardés.
 
 HV+ vérifie elle-même s'il existe une nouvelle version et vous la propose. Pour les autres applis, revenez sur cette page : les liens donnent toujours la dernière version.
 
