@@ -3,6 +3,8 @@
 Toutes les applications Android d'Alphamat (Bobo-Dioulasso), à télécharger gratuitement.
 Les liens ci-dessous donnent **toujours la dernière version**.
 
+👉 **Page de téléchargement (à partager)** : https://alphamat721-crypto.github.io/alphamat-applis/
+
 | Appli | Pour quoi faire | Android 8 et plus | Android 5.1 à 7 |
 |---|---|---|---|
 | 🎬 **HV+** | Lecteur de vidéos et d'images : gestes, sous-titres, égaliseur 3D, écoute en arrière-plan, coffre privé | [HV_Plus.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/hvplus/HV_Plus.apk) | [HV_Plus_Lite.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/hvplus/HV_Plus_Lite.apk) |
