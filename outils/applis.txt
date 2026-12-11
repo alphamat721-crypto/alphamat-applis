@@ -19,4 +19,4 @@ applis-apk|SuguRaaga_v||SuguRaaga|suguraaga
 applis-apk|Retour_v||Retour|retour
 mutuelle|Mutuelle_v|Mutuelle_Lite_v|Mutuelle|mutuelle
 mixora|Mixora_v|Mixora_Lite_v|Mixora|mixora
-lanceur|Cubora_v|Cubora_Lite_v|Cubora|lanceur
+lanceur|Orbix3D_v|Orbix3D_Lite_v|Orbix3D|lanceur
