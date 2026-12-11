@@ -19,3 +19,4 @@ applis-apk|SuguRaaga_v||SuguRaaga|suguraaga
 applis-apk|Retour_v||Retour|retour
 mutuelle|Mutuelle_v|Mutuelle_Lite_v|Mutuelle|mutuelle
 mixora|Mixora_v|Mixora_Lite_v|Mixora|mixora
+lanceur|Lanceur3D_v|Lanceur3D_Lite_v|Lanceur3D|lanceur
