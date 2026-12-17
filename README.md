@@ -29,6 +29,7 @@ Les liens ci-dessous donnent **toujours la dernière version**.
 | 🗣️ **Faso Tiim** | Version Android de fasotiim.pages.dev | [FasoTiim.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/fasotiim/FasoTiim.apk) | même fichier |
 | 🛒 **SuguRaaga** | Marché virtuel (version Android du site) | [SuguRaaga.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/suguraaga/SuguRaaga.apk) | même fichier |
 | 🔍 **Retour** | Recherche inversée d'images, vidéos et texte | [Retour.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/retour/Retour.apk) | même fichier |
+| 🎓 **FasoConcours** | QCM corrigés pour les concours (infirmier, enseignement) | [FasoConcours.apk](https://github.com/alphamat721-crypto/alphamat-applis/releases/download/fasoconcours/FasoConcours.apk) | même fichier |
 
 ## Installer
 1. Touchez le lien de votre version d'Android : le fichier `.apk` se télécharge.
@@ -44,7 +45,7 @@ Toutes les versions : onglet [Releases](https://github.com/alphamat721-crypto/al
 - WhatsApp : [+226 77 76 97 65](https://wa.me/22677769765)
 - E-mail : alphamat721@gmail.com
 
-Aussi : applis web gratuites ([BINGO](https://bingoz.pages.dev/), [MatStoriesLab](https://matstorieslab.pages.dev/), [Faso Tiim](https://fasotiim.pages.dev/), [SuguRaaga](https://suguraga.pages.dev/), [Retour](https://retour.pages.dev/)) et logiciels Windows Baara et Lognafa (sur demande).
+Aussi : applis web gratuites ([BINGO](https://bingoz.pages.dev/), [MatStoriesLab](https://matstorieslab.pages.dev/), [Faso Tiim](https://fasotiim.pages.dev/), [SuguRaaga](https://suguraga.pages.dev/), [Retour](https://retour.pages.dev/), [FasoConcours](https://faso-concours.pages.dev/)) et logiciels Windows Baara et Lognafa (sur demande).
 
 ## Pour l'administrateur
 - Chaque nouvelle Release d'un dépôt privé est recopiée ici automatiquement toutes les heures (`.github/workflows/miroir.yml`, secret `APK_TOKEN` requis dans ce dépôt).
