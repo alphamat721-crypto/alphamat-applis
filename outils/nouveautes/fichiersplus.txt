@@ -1,0 +1,2 @@
+2.8.0
+• Explorateur : la taille des éléments sélectionnés s'affiche en bas.
