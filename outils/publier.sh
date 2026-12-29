@@ -15,6 +15,8 @@ ${n}_Lite_v$v.apk : Android 5.1 et plus (version Lite)"
 else
   corps="${n}_v$v.apk"
 fi
+# SavoirPlus (ex-FasoConcours) : l'ancien nom reste servi avec le MÊME APK, pour les applis déjà installées
+if [ "$p" = "fasoconcours" ]; then cp "$c" "$t/fixe/FasoConcours.apk"; fi
 if gh release view "$p-v$v" >/dev/null 2>&1; then
   echo "$p-v$v existe déjà : fichiers remplacés"
   gh release upload "$p-v$v" "$t/${n}_v$v.apk" ${l:+"$t/${n}_Lite_v$v.apk"} --clobber
