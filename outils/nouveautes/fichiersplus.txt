@@ -1,2 +1,4 @@
-2.8.0
-• Explorateur : la taille des éléments sélectionnés s'affiche en bas.
+2.9.0
+• Explorateur : le + crée un dossier ou un fichier ; nouveau bouton pour ouvrir un onglet.
+• Bouton « Tout sélectionner » en haut pendant une sélection.
+• La taille des éléments sélectionnés s'affiche en bas.
