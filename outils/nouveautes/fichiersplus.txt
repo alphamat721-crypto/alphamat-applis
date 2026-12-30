@@ -1,4 +1,3 @@
-2.9.2
-• Copie et déplacement vers la carte SD ou la clé USB encore plus rapides : l’enregistrement se fait pendant la copie.
-• La barre suit la vitesse réelle, et la copie continue écran éteint.
-• L’original n’est effacé qu’une fois le fichier enregistré.
+2.9.3
+• Nouveau : « Test de vitesse » (Outils, ou appui long sur un stockage) pour voir ce que votre carte SD ou clé USB peut vraiment écrire.
+• Copie vers la carte SD plus rapide ; l’original n’est effacé qu’une fois le fichier enregistré.
