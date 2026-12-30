@@ -1,4 +1,3 @@
-2.5.0
-• FasoConcours devient SavoirPlus, avec une nouvelle icône.
-• Formule Ultra : créez vos QCM à partir de vos documents.
-• Version Lite pour les anciens téléphones (Android 5.1 à 7).
+2.6.0
+• Un seul numéro de version pour l’application et son contenu.
+• Sécurité : fichier interne inutile retiré de l’application.
