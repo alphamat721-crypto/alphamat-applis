@@ -1,4 +1,4 @@
-2.9.0
-• Explorateur : le + crée un dossier ou un fichier ; nouveau bouton pour ouvrir un onglet.
-• Bouton « Tout sélectionner » en haut pendant une sélection.
-• La taille des éléments sélectionnés s'affiche en bas.
+2.9.1
+• Déplacement et copie vers la carte SD ou la clé USB : plus régulier, la barre suit la vitesse réelle de la carte.
+• La copie continue à bon rythme écran éteint.
+• Un fichier incomplet est effacé si la copie échoue.
