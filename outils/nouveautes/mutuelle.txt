@@ -1,0 +1,3 @@
+4.3.2
+• La mise à jour se télécharge et s’installe désormais dans l’application : plus de navigateur ni de compte GitHub.
+• L’application se ferme pendant l’installation : touchez ensuite « Ouvrir ».
