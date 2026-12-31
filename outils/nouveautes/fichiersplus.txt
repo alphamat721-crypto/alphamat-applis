@@ -1,2 +1,2 @@
-2.9.4
-• La mise à jour se télécharge et s’installe désormais dans l’application : plus de navigateur ni de compte GitHub.
+2.9.5
+• Version d’essai de la nouvelle mise à jour dans l’application.
