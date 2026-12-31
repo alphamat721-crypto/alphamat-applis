@@ -1,2 +1,2 @@
-2.9.5
-• Version d’essai de la nouvelle mise à jour dans l’application.
+2.9.6
+• Avant l’installation, un message prévient que l’application se ferme : touchez ensuite « Ouvrir ».
