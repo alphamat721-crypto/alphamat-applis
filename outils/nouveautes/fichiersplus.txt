@@ -1,3 +1,2 @@
-2.9.3
-• Nouveau : « Test de vitesse » (Outils, ou appui long sur un stockage) pour voir ce que votre carte SD ou clé USB peut vraiment écrire.
-• Copie vers la carte SD plus rapide ; l’original n’est effacé qu’une fois le fichier enregistré.
+2.9.4
+• La mise à jour se télécharge et s’installe désormais dans l’application : plus de navigateur ni de compte GitHub.
