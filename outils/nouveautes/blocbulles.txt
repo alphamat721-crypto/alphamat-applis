@@ -1,4 +1,2 @@
-2.1.0
-• Glissez un bloc vers 2 autres de sa couleur : le groupe de 3 se casse tout seul
-• Les messages sont en haut, ils ne cachent plus le jeu
-• Objectif et pression en jauges rondes, hors de la chambre
+2.1.1
+• Bonne année ! Un feu d'artifice à l'ouverture les 31 décembre et 1er janvier (touchez pour le fermer)

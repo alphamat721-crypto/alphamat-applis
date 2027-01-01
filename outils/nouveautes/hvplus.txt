@@ -1,3 +1,2 @@
-2.23.1
-• La mise à jour se télécharge et s’installe désormais dans l’application : plus de navigateur ni de compte GitHub.
-• L’application se ferme pendant l’installation : touchez ensuite « Ouvrir ».
+2.23.2
+• Bonne année ! Un feu d'artifice à l'ouverture les 31 décembre et 1er janvier (touchez pour le fermer)
