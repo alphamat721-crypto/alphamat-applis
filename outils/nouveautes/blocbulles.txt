@@ -1,5 +1,4 @@
-2.0.0
-• Nouvelle aventure, bien plus difficile : pression, blocs gelés, coups de bélier, gardiens
-• 3 sorties en bas, bec doré ×2 et vanne latérale
-• Bombes, fusées, combos, coffres et trophées
-• 10 mondes en 3D en plein écran, réglages et aide
+2.1.0
+• Glissez un bloc vers 2 autres de sa couleur : le groupe de 3 se casse tout seul
+• Les messages sont en haut, ils ne cachent plus le jeu
+• Objectif et pression en jauges rondes, hors de la chambre
