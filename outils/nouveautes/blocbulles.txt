@@ -1,3 +1,5 @@
-1.4.1
-• La mise à jour se télécharge et s’installe désormais dans l’application : plus de navigateur ni de compte GitHub.
-• L’application se ferme pendant l’installation : touchez ensuite « Ouvrir ».
+2.0.0
+• Nouvelle aventure, bien plus difficile : pression, blocs gelés, coups de bélier, gardiens
+• 3 sorties en bas, bec doré ×2 et vanne latérale
+• Bombes, fusées, combos, coffres et trophées
+• 10 mondes en 3D en plein écran, réglages et aide

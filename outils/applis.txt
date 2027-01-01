@@ -8,7 +8,7 @@ appelo|Appelo_v|Appelo_Lite_v|Appelo|appelo
 clavier-chic|clavierchic_v|clavierchiclite_v|ClavierChic|clavierchic
 statubox|StatuBox_v||StatuBox|statubox
 enregistreur-appel|EnregistreurAppels_v||EnregistreurAppels|enregistreurappels
-blocbulles|BlocBulles_v||BlocBulles|blocbulles
+blocbulles|BlocBulles_v|BlocBulles_Lite_v|BlocBulles|blocbulles
 jeuxdenfants|calculmalin_v||CalculMalin|calculmalin
 jeuxdenfants|motsmalins_v||MotsMalins|motsmalins
 jeuxdenfants|petitgenie_v||PetitGenie|petitgenie
