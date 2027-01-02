@@ -1,2 +1,4 @@
-2.1.1
-• Bonne année ! Un feu d'artifice à l'ouverture les 31 décembre et 1er janvier (touchez pour le fermer)
+3.0.0
+• Gardien géant aux niveaux 10, 20, 30…, joker arc-en-ciel et pouvoirs gagnés par les combos
+• Défi du jour, mode sans fin et album de tenues et de décors
+• Partie reprise après un appel, numéro de version en haut
